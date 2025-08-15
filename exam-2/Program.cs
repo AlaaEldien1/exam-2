@@ -179,7 +179,7 @@ namespace exam_2
                         }
                         else if (q is TrueOrFalse tf)
                         {
-                            Console.WriteLine($"Correct Answer: {tf.CorrectAnswerBool()}");
+                            Console.WriteLine($"Correct Answer : {tf.CorrectAnswerBool()}");
                         }
                     }
                 }
